@@ -1,0 +1,5 @@
+/* Using inline styles and existing component styles for the form layout. */
+.sheetContent {
+  width: 100%;
+  max-width: 640px;
+}
